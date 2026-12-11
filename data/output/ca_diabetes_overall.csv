@@ -1,0 +1,58 @@
+population,year,geography,measure,adjustment,analysis,domain,condition,primary_sex,primary_age,primary_dual,fips,county,state,urban,primary_race,primary_eligibility,primary_denominator,analysis_value
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06001,Alameda County,CALIFORNIA,Urban,All,All,"10,000+",25
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06005,Amador County,CALIFORNIA,Rural,All,All,500-999,20
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06007,Butte County,CALIFORNIA,Urban,All,All,"1,000-4,999",24
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06009,Calaveras County,CALIFORNIA,Rural,All,All,500-999,19
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06011,Colusa County,CALIFORNIA,Rural,All,All,11-499,35
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06013,Contra Costa County,CALIFORNIA,Urban,All,All,"5,000-9,999",23
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06015,Del Norte County,CALIFORNIA,Rural,All,All,500-999,23
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06017,El Dorado County,CALIFORNIA,Urban,All,All,"1,000-4,999",16
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06019,Fresno County,CALIFORNIA,Urban,All,All,"5,000-9,999",35
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06021,Glenn County,CALIFORNIA,Rural,All,All,500-999,35
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06023,Humboldt County,CALIFORNIA,Rural,All,All,"1,000-4,999",20
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06025,Imperial County,CALIFORNIA,Urban,All,All,"1,000-4,999",41
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06027,Inyo County,CALIFORNIA,Rural,All,All,11-499,20
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06029,Kern County,CALIFORNIA,Urban,All,All,"5,000-9,999",32
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06031,Kings County,CALIFORNIA,Urban,All,All,"1,000-4,999",35
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06033,Lake County,CALIFORNIA,Rural,All,All,"1,000-4,999",23
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06035,Lassen County,CALIFORNIA,Rural,All,All,500-999,25
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06037,Los Angeles County,CALIFORNIA,Urban,All,All,"10,000+",32
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06039,Madera County,CALIFORNIA,Urban,All,All,"1,000-4,999",28
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06041,Marin County,CALIFORNIA,Urban,All,All,"1,000-4,999",17
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06043,Mariposa County,CALIFORNIA,Rural,All,All,11-499,25
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06045,Mendocino County,CALIFORNIA,Rural,All,All,"1,000-4,999",21
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06047,Merced County,CALIFORNIA,Urban,All,All,"1,000-4,999",31
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06049,Modoc County,CALIFORNIA,Rural,All,All,11-499,24
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06051,Mono County,CALIFORNIA,Rural,All,All,11-499,13
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06053,Monterey County,CALIFORNIA,Urban,All,All,"1,000-4,999",32
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06055,Napa County,CALIFORNIA,Urban,All,All,"1,000-4,999",22
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06057,Nevada County,CALIFORNIA,Rural,All,All,"1,000-4,999",17
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06059,Orange County,CALIFORNIA,Urban,All,All,"10,000+",25
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06061,Placer County,CALIFORNIA,Urban,All,All,"1,000-4,999",18
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06063,Plumas County,CALIFORNIA,Rural,All,All,11-499,17
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06065,Riverside County,CALIFORNIA,Urban,All,All,"10,000+",26
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06067,Sacramento County,CALIFORNIA,Urban,All,All,"10,000+",23
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06069,San Benito County,CALIFORNIA,Urban,All,All,500-999,33
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06071,San Bernardino County,CALIFORNIA,Urban,All,All,"10,000+",28
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06073,San Diego County,CALIFORNIA,Urban,All,All,"10,000+",25
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06075,San Francisco County,CALIFORNIA,Urban,All,All,"5,000-9,999",22
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06077,San Joaquin County,CALIFORNIA,Urban,All,All,"5,000-9,999",27
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06079,San Luis Obispo County,CALIFORNIA,Urban,All,All,"1,000-4,999",18
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06081,San Mateo County,CALIFORNIA,Urban,All,All,"1,000-4,999",22
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06083,Santa Barbara County,CALIFORNIA,Urban,All,All,"1,000-4,999",28
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06085,Santa Clara County,CALIFORNIA,Urban,All,All,"5,000-9,999",25
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06087,Santa Cruz County,CALIFORNIA,Urban,All,All,"1,000-4,999",23
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06089,Shasta County,CALIFORNIA,Urban,All,All,"5,000-9,999",22
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06091,Sierra County,CALIFORNIA,Rural,All,All,11-499,20
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06093,Siskiyou County,CALIFORNIA,Rural,All,All,"1,000-4,999",19
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06095,Solano County,CALIFORNIA,Urban,All,All,"1,000-4,999",23
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06097,Sonoma County,CALIFORNIA,Urban,All,All,"1,000-4,999",20
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06099,Stanislaus County,CALIFORNIA,Urban,All,All,"5,000-9,999",29
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06101,Sutter County,CALIFORNIA,Urban,All,All,"1,000-4,999",30
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06103,Tehama County,CALIFORNIA,Rural,All,All,"1,000-4,999",23
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06105,Trinity County,CALIFORNIA,Rural,All,All,500-999,20
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06107,Tulare County,CALIFORNIA,Urban,All,All,"5,000-9,999",33
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06109,Tuolumne County,CALIFORNIA,Rural,All,All,"1,000-4,999",18
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06111,Ventura County,CALIFORNIA,Urban,All,All,"5,000-9,999",26
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06113,Yolo County,CALIFORNIA,Urban,All,All,"1,000-4,999",25
+Medicare Fee For Service,2023,County,Prevalence,Unsmoothed actual,Base measure,Primary chronic conditions,Diabetes,All,<65,Dual & non-dual,06115,Yuba County,CALIFORNIA,Urban,All,All,"1,000-4,999",28
